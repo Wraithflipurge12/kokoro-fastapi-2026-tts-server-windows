@@ -173,8 +173,6 @@ Independent build. This Windows package was assembled by independent maintainers
   <a href="https://software-expert.cc/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-*Search tags: kokoro fastapi 2026 · kokoro fastapi 2026 free download · kokoro fastapi 2026 full version · kokoro fastapi 2026 offline installer · kokoro fastapi 2026 windows 11 · kokoro fastapi 2026 windows 10 · kokoro fastapi 2026 setup · kokoro fastapi 2026 x64*
-
 ## Credits
 
 This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
