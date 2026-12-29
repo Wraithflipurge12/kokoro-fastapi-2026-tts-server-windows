@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Kokoro FastAPI 2026 logo" width="96"></p>
 <h1 align="center">Kokoro FastAPI 2026</h1>
 <p align="center">Dockerized FastAPI wrapper for the Kokoro-82M text-to-speech model, exposing an OpenAI-compatible speech API with 54 voices in nine languages, streaming audio, captions and a built-in web player</p>
+<p align="center"><b>Kokoro FastAPI 2026 0.11.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -164,6 +165,14 @@ Both are assets from the remsky/Kokoro-FastAPI repository. webui-screenshot.png 
 It is a speech server, not a chat app, and it has no speech recognition. The Realtime route accepts text only and ignores instructions. Voice tuning is a nudge toward a reference clip, not cloning. The Realtime websocket is 24 kHz PCM. The GPU image is CUDA only, so Apple Silicon needs the CPU image or the native uv path. And with a very long input the model chunks text, so prosody can drift at chunk boundaries.
 
 </details>
+
+<details>
+<summary>Where can I download Kokoro FastAPI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Kokoro FastAPI 2026 0.11.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: kokoro fastapi 2026 free download, kokoro fastapi 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
