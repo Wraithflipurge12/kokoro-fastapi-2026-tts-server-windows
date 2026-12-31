@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Kokoro FastAPI is a Dockerized FastAPI wrapper around the Kokoro-82M text-to-speech model. The repository github.com/remsky/Kokoro-FastAPI had 5,841 stars, 984 forks and 35 watchers on 29 December 2026, was created on 30 December 2024 and was last pushed the same day this page was prepared. The code is Apache-2.0 and the model weights it loads from hexgrad/Kokoro-82M are Apache-2.0 as well. The server listens on port 8880 and speaks the OpenAI audio speech contract, so any client that already talks to OpenAI TTS can be pointed at it by changing the base URL and leaving the key as any placeholder string.
@@ -27,7 +27,7 @@ On Windows the normal path is Docker Desktop with the WSL2 backend: docker run -
 ![Swagger page for the Kokoro TTS API listing OpenAI compatible routes such as Create Speech, Download Audio File, List Models and List Voices, plus Phonemize Text and Generate From Phonemes](screenshots/kokoro-fastapi-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -179,7 +179,7 @@ Use the download button on this page — it opens the Kokoro FastAPI 2026 0.11.0
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kokoro-fastapi-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
